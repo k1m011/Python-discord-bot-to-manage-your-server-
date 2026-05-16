@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 Bot Discord — Gestion complète
 
 Un bot Discord complet en Python avec modération, économie, casino, tickets, anti-raid, automod et bien plus !
@@ -307,3 +308,7 @@ Ce projet est open-source, libre d'utilisation et de modification. Un crédit es
 ## 🤝 Contribution
 
 Les PR et issues sont les bienvenues ! N'hésite pas à fork le projet et proposer des améliorations.
+=======
+# Python-discord-bot-to-manage-your-server-
+A bot created by k1m011 used ai to help with, but can do everything !
+>>>>>>> ca1b485e0e6126380abf9b0cb4e825f3aaa32b2e
